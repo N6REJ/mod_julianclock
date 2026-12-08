@@ -3,23 +3,23 @@
   "owner": "N6REJ",
   "repo": "mod_julianclock",
   "visibility": "public",
-  "generatedAt": "2026-12-07T18:58:01.058Z",
+  "generatedAt": "2026-12-08T18:00:00.025Z",
   "stats": {
-    "total": 317,
-    "day": 0,
-    "week": 1,
-    "month": 3
+    "total": 362,
+    "day": 45,
+    "week": 45,
+    "month": 48
   },
   "partial": {
     "day": false,
-    "week": false,
+    "week": true,
     "month": false
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 58,
+    "count": 59,
     "firstDate": "2026-10-10",
-    "lastDate": "2026-12-07",
+    "lastDate": "2026-12-08",
     "series": {
       "2026-10-10": 165,
       "2026-10-11": 165,
@@ -78,7 +78,8 @@
       "2026-12-04": 317,
       "2026-12-05": 317,
       "2026-12-06": 317,
-      "2026-12-07": 317
+      "2026-12-07": 317,
+      "2026-12-08": 362
     }
   },
   "profile": {
